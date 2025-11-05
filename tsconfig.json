@@ -1,0 +1,12 @@
+{
+  "compilerOptions": {
+    "target": "es2015",
+    "module": "esnext",
+    "moduleResolution": "node",
+    "outDir": "./dist",
+    "rootDir": "./k6",
+    "strict": true,
+    "esModuleInterop": true
+  },
+  "include": ["k6/**/*.ts"]
+}

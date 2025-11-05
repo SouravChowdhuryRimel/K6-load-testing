@@ -1,0 +1,14 @@
+{
+  "name": "load-testing-k6",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "tsc",
+    "test:k6:basic": "k6 run dist/tests/basic.test.js",
+    "test:k6:stress": "k6 run dist/tests/stress.test.js"
+  
+  },
+  "devDependencies": {
+    "@types/k6": "^0.49.0",
+    "typescript": "^5.4.0"
+  }
+}
